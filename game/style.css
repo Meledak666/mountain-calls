@@ -1,0 +1,48 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: #0b1020; color: #e8e4d8;
+  font-family: "DejaVu Sans Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+#app { width: 1280px; margin: 0 auto; padding: 10px 22px 6px; }
+header { display: flex; align-items: baseline; gap: 22px; border-bottom: 2px solid #3d5a80; padding-bottom: 6px; }
+h1 { margin: 0; font-size: 26px; letter-spacing: 3px; color: #ffd166; }
+#tagline { margin: 0; color: #a8c3e8; font-size: 15px; }
+#stage { display: flex; gap: 16px; margin-top: 12px; }
+#map {
+  margin: 0; padding: 12px 14px; background: #101830; border: 2px solid #3d5a80; border-radius: 8px;
+  font-size: 18px; line-height: 1.08; letter-spacing: 2px; white-space: pre;
+}
+#panel {
+  width: 372px; padding: 12px 16px; background: #141d38; border: 2px solid #3d5a80; border-radius: 8px;
+  font-size: 13.5px; line-height: 1.32;
+}
+#panel h2 { margin: 0 0 6px; font-size: 19px; color: #ffd166; letter-spacing: 1px; }
+#panel .quest { color: #ffe9a8; }
+#panel .clue { color: #9be7c4; font-style: italic; }
+#panel .danger { color: #ff8fa3; font-weight: bold; }
+#panel .gear { color: #a8c3e8; }
+#panel .dim { color: #8b93a7; }
+#panel hr { border: 0; border-top: 1px solid #3d5a80; margin: 8px 0; }
+#log {
+  margin-top: 10px; min-height: 58px; padding: 8px 14px; background: #0e1528;
+  border-left: 5px solid #ffd166; font-size: 16px; line-height: 1.4;
+}
+#log .old { color: #8b93a7; }
+#keys { margin-top: 8px; color: #a8c3e8; font-size: 14.5px; text-align: center; }
+.c-player { color: #ffffff; background: #b5179e; font-weight: bold; border-radius: 3px; }
+.c-enemy { color: #ff5964; font-weight: bold; }
+.c-intent { color: #ff8fa3; background: #4a1020; }
+.c-gear { color: #ffd166; font-weight: bold; }
+.c-quest { color: #ffe45e; font-weight: bold; }
+.c-clue { color: #9be7c4; font-weight: bold; }
+.c-exit { color: #80ffdb; font-weight: bold; }
+.c-ice { color: #a8dadc; }
+.c-chasm { color: #22283d; }
+.c-rock { color: #6c7a99; }
+.c-tree { color: #57cc99; }
+.c-water { color: #4cc9f0; }
+.c-scree { color: #c9a86a; }
+.c-wall { color: #55648a; }
+body.storm { background: #120d24; }
+body.storm #map { background: #1a1233; border-color: #7b5ea7; }
+body.storm #panel { border-color: #7b5ea7; }
